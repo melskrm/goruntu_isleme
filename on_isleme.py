@@ -115,7 +115,7 @@ def on_isle(goruntu, yontem="gri"):
 
 if __name__ == "__main__":
     proje_klasoru = Path(__file__).resolve().parent
-    fotograf_klasoru = proje_klasoru / "fotograflar"
+    fotograf_klasoru = proje_klasoru / "fotolar"
     cikti_klasoru = proje_klasoru / "on_isleme_ciktilari"
     
 
@@ -152,3 +152,7 @@ if __name__ == "__main__":
                 raise OSError(f"Görüntü kaydedilemedi: {cikti}")
 
             print(f"Kaydedildi: {cikti.name}")
+
+
+
+            
